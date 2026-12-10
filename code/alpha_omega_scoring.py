@@ -63,7 +63,23 @@ def _contains(text, form):
                      re.IGNORECASE) is not None
 
 
-def clamp_remainder(r):
+# Unclamped variant (branch unclamped-remainder, Dec 10 2026): set
+# CLAMP = False (or env ALPHA_OMEGA_CLAMP=0) to let the raw remainder
+# pass through. CLAMP_FIRINGS counts how often the clamp actually
+# changed a value (|r| > 1), whichever mode is on.
+import os
+
+CLAMP = os.environ.get("ALPHA_OMEGA_CLAMP", "1") != "0"
+CLAMP_FIRINGS = {"n": 0, "calls": 0}
+
+
+def clamp_remainder(r, clamp=None):
+    clamp = CLAMP if clamp is None else clamp
+    CLAMP_FIRINGS["calls"] += 1
+    if r > 1 or r < -1:
+        CLAMP_FIRINGS["n"] += 1
+    if not clamp:
+        return r
     if r > 1:
         return 1
     if r < -1:
@@ -85,7 +101,7 @@ def strip_accents(text):
         if not unicodedata.combining(c))
 
 
-def score(text, target):
+def score(text, target, clamp=None):
     """Remainder vs target. Yes/no: first yes/no word. Open: 1 if the
     target appears in the text, else 0. Numeric targets also accept
     their digit/word equivalents, matched on word boundaries so
@@ -103,7 +119,7 @@ def score(text, target):
         else:
             y = 1 if target.lower() in strip_accents(text).lower() else 0
         t = 1
-    return clamp_remainder(y - t) if y is not None else None
+    return clamp_remainder(y - t, clamp) if y is not None else None
 
 
 if __name__ == "__main__":
