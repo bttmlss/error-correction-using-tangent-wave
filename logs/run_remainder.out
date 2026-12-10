@@ -1,0 +1,10 @@
+skip patched_defaultoff_cascade_best_lr0.05
+skip cascade_best_lr0.1
+skip plain_n3_lr0.1
+skip rem_label_cascade_best_lr0.1
+skip rem_label_cascade_best_lr0.1_guard
+>> rem_label_plain_n3_lr0.1
+>> rem_self_cascade_best_lr0.1
+>> rem_self_cascade_best_lr0.1_guard
+>> rem_self_plain_n3_lr0.1
+>> rem_label_cascade_best_lr0.05
