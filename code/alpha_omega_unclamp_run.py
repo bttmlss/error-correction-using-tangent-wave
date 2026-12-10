@@ -37,6 +37,13 @@ OUT_DIR = os.path.join(HERE, "..", "runs")
 SEED = 20262022
 ZERO_ID = 15
 ARMS = sys.argv[1].split(",") if len(sys.argv) > 1 else ["A", "B", "C", "D", "E"]
+# Optional: which clamp modes to run for arms B-E ("both", "unclamped", "clamped"),
+# and a saved results file to reuse arm A from (skips regenerating it).
+MODES = {"both": (True, False), "unclamped": (False,), "clamped": (True,)}[
+    os.environ.get("UNCLAMP_MODES", "both")]
+REUSE_A = os.environ.get("UNCLAMP_REUSE_A")
+OUT_NAME = os.environ.get("UNCLAMP_OUT", "unclamp_results.json")
+torch.set_num_threads(int(os.environ.get("UNCLAMP_THREADS", torch.get_num_threads())))
 TRAIN_ANSWERS = {  # same supervised answers as alpha_omega_lora_train.py
     "Is ice cold?": "Yes, ice is cold.",
     "Do dogs meow?": "No, dogs do not meow.",
@@ -205,17 +212,21 @@ def main():
     t0 = time.time()
     lm = LM()
     out = {"arms": ARMS}
-    base_rows = run_base(lm, qs, label="A")
-    out["A"] = {"summary": score_rows(base_rows), "rows": base_rows,
-                "n_tokens": sum(len(r["token_stream"]) for r in base_rows),
-                "seconds": time.time() - t0}
+    if REUSE_A:
+        out["A"] = json.load(open(REUSE_A))["A"]
+        base_rows = out["A"]["rows"]
+    else:
+        base_rows = run_base(lm, qs, label="A")
+        out["A"] = {"summary": score_rows(base_rows), "rows": base_rows,
+                    "n_tokens": sum(len(r["token_stream"]) for r in base_rows),
+                    "seconds": time.time() - t0}
     print("A", json.dumps(out["A"]["summary"], indent=1), "tokens", out["A"]["n_tokens"], flush=True)
-    json.dump(out, open(f"{OUT_DIR}/unclamp_results.json", "w"), indent=1, default=str)
+    json.dump(out, open(f"{OUT_DIR}/{OUT_NAME}", "w"), indent=1, default=str)
     misses = [r for r in base_rows if r["remainders"]["orig_clamped"] != 0]
     for arm, rule in (("C", "label"), ("D", "float")):
         if arm not in ARMS:
             continue
-        for clamp in (True, False):
+        for clamp in MODES:
             key = f"{arm}_{'clamped' if clamp else 'unclamped'}"
             train = []
             for r in misses:
@@ -227,19 +238,19 @@ def main():
             out[key] = {"weights": [(q, w) for q, _, w in train], "summary": score_rows(rows),
                         "stats": stats, "rows": rows, "seconds": time.time() - t}
             print(key, json.dumps(out[key]["summary"]), flush=True)
-            json.dump(out, open(f"{OUT_DIR}/unclamp_results.json", "w"), indent=1, default=str)
+            json.dump(out, open(f"{OUT_DIR}/{OUT_NAME}", "w"), indent=1, default=str)
     if "B" in ARMS:
-        for clamp in (True, False):
+        for clamp in MODES:
             t = time.time(); rows, right = retry(lm, qs, "label", clamp, f"B{'c' if clamp else 'u'}")
             out[f"B_{'clamped' if clamp else 'unclamped'}"] = {"right": right, "rows": rows, "seconds": time.time() - t}
-            json.dump(out, open(f"{OUT_DIR}/unclamp_results.json", "w"), indent=1, default=str)
+            json.dump(out, open(f"{OUT_DIR}/{OUT_NAME}", "w"), indent=1, default=str)
     if "E" in ARMS:
-        for clamp in (True, False):
+        for clamp in MODES:
             t = time.time(); rows, right = retry(lm, qs, "float", clamp, f"E{'c' if clamp else 'u'}")
             out[f"E_{'clamped' if clamp else 'unclamped'}"] = {"right": right, "rows": rows, "seconds": time.time() - t}
-            json.dump(out, open(f"{OUT_DIR}/unclamp_results.json", "w"), indent=1, default=str)
+            json.dump(out, open(f"{OUT_DIR}/{OUT_NAME}", "w"), indent=1, default=str)
     out["total_seconds"] = time.time() - t0
-    json.dump(out, open(f"{OUT_DIR}/unclamp_results.json", "w"), indent=1, default=str)
+    json.dump(out, open(f"{OUT_DIR}/{OUT_NAME}", "w"), indent=1, default=str)
     print(f"total {out['total_seconds']:.0f}s", flush=True)
 
 
