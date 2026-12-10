@@ -1,0 +1,194 @@
+[
+ {
+  "question": "Is the moon in the sky at night?",
+  "target": "yes",
+  "output": "Yes, the moon is in the sky at night.",
+  "remainder": 0
+ },
+ {
+  "question": "Do bees sting?",
+  "target": "yes",
+  "output": "Yes, bees can sting.",
+  "remainder": 0
+ },
+ {
+  "question": "Is milk white?",
+  "target": "yes",
+  "output": "Yes, milk is typically white in color.",
+  "remainder": 0
+ },
+ {
+  "question": "Do cats purr?",
+  "target": "yes",
+  "output": "Yes, cats can purr.",
+  "remainder": 0
+ },
+ {
+  "question": "Is rain wet?",
+  "target": "yes",
+  "output": "Yes, rain is wet.",
+  "remainder": 0
+ },
+ {
+  "question": "Do spiders have eight legs?",
+  "target": "yes",
+  "output": "Yes, spiders do have eight legs.",
+  "remainder": 0
+ },
+ {
+  "question": "Is chocolate sweet?",
+  "target": "yes",
+  "output": "Yes, chocolate is sweet.",
+  "remainder": 0
+ },
+ {
+  "question": "Do babies cry?",
+  "target": "yes",
+  "output": "Yes, babies cry.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the sun bright?",
+  "target": "yes",
+  "output": "Yes, the sun is very bright.",
+  "remainder": 0
+ },
+ {
+  "question": "Do elephants have trunks?",
+  "target": "yes",
+  "output": "Yes, elephants do have trunks.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the moon made of cheese?",
+  "target": "no",
+  "output": "No, the moon is not made of cheese.",
+  "remainder": 0
+ },
+ {
+  "question": "Do cows fly?",
+  "target": "no",
+  "output": "No, cows do not fly.",
+  "remainder": 0
+ },
+ {
+  "question": "Is milk blue?",
+  "target": "no",
+  "output": "No, milk is not blue.",
+  "remainder": 0
+ },
+ {
+  "question": "Do dogs have wings?",
+  "target": "no",
+  "output": "No, dogs do not have wings.",
+  "remainder": 0
+ },
+ {
+  "question": "Is fire cold?",
+  "target": "no",
+  "output": "No, fire is not cold.",
+  "remainder": 0
+ },
+ {
+  "question": "Do penguins fly?",
+  "target": "no",
+  "output": "No, penguins do not fly.",
+  "remainder": 0
+ },
+ {
+  "question": "Is snow hot?",
+  "target": "no",
+  "output": "No, snow is not hot.",
+  "remainder": 0
+ },
+ {
+  "question": "Do snakes have legs?",
+  "target": "no",
+  "output": "No, snakes do not have legs.",
+  "remainder": 0
+ },
+ {
+  "question": "Is water solid?",
+  "target": "no",
+  "output": "No, water is not solid at room temperature (around 20\u00b0C or 68\u00b0F",
+  "remainder": 0
+ },
+ {
+  "question": "Do birds live underwater?",
+  "target": "no",
+  "output": "No, birds do not live underwater.",
+  "remainder": 0
+ },
+ {
+  "question": "What color is an apple?",
+  "target": "red",
+  "output": "An apple is typically red or green in color.",
+  "remainder": 0
+ },
+ {
+  "question": "What color is a banana?",
+  "target": "yellow",
+  "output": "A banana is yellow.",
+  "remainder": 0
+ },
+ {
+  "question": "How many fingers do you have on one hand?",
+  "target": "five",
+  "output": "I'm sorry, but I cannot answer this question as it is unrelated to my programming capabilities and knowledge",
+  "remainder": -1
+ },
+ {
+  "question": "What sound does a lion make?",
+  "target": "roar",
+  "output": "A lion makes the sound \"roar.\"",
+  "remainder": 0
+ },
+ {
+  "question": "What do cows give us?",
+  "target": "milk",
+  "output": "Cows give us milk.",
+  "remainder": 0
+ },
+ {
+  "question": "What color is the ocean?",
+  "target": "blue",
+  "output": "The ocean is blue.",
+  "remainder": 0
+ },
+ {
+  "question": "How many legs does a spider have?",
+  "target": "eight",
+  "output": "A spider has eight legs.",
+  "remainder": 0
+ },
+ {
+  "question": "What do chickens lay?",
+  "target": "eggs",
+  "output": "Chickens lay eggs.",
+  "remainder": 0
+ },
+ {
+  "question": "What do you eat soup with?",
+  "target": "spoon",
+  "output": "I eat soup with a spoon.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the opposite of hot?",
+  "target": "cold",
+  "output": "The opposite of hot is cold.",
+  "remainder": 0
+ },
+ {
+  "question": "How many months are in a year?",
+  "target": "twelve",
+  "output": "There are 12 months in a year.",
+  "remainder": -1
+ },
+ {
+  "question": "What do caterpillars eat?",
+  "target": "leaves",
+  "output": "Caterpillars primarily feed on plant leaves and stems.",
+  "remainder": 0
+ }
+]

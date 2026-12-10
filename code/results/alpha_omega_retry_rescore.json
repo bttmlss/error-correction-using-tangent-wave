@@ -1,0 +1,426 @@
+[
+ {
+  "question": "Is the grass green?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is the sky blue?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is fire hot?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is ice cold?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": -1
+   },
+   {
+    "attempt": 2,
+    "new_remainder": -1,
+    "old_remainder": null
+   },
+   {
+    "attempt": 3,
+    "new_remainder": -1,
+    "old_remainder": null
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Do birds fly?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Do fish swim?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is the sun hot?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is snow white?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Do dogs bark?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Do cats meow?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is the grass purple?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is the sky green?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Do pigs fly?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is ice hot?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is water dry?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is the sun cold?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is snow black?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Do fish fly?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Do dogs meow?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 1
+   },
+   {
+    "attempt": 2,
+    "new_remainder": -1,
+    "old_remainder": null
+   },
+   {
+    "attempt": 3,
+    "new_remainder": -1,
+    "old_remainder": null
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "Is sugar salty?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What color is the sky?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What color is the grass?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -0.90625,
+    "old_remainder": -1
+   },
+   {
+    "attempt": 2,
+    "new_remainder": 1,
+    "old_remainder": -1
+   },
+   {
+    "attempt": 3,
+    "new_remainder": 1,
+    "old_remainder": -1
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "How many legs does a dog have?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What sound does a cow make?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What sound does a duck make?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What do bees make?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What color is the sun?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "How many days are in a week?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": -1
+   },
+   {
+    "attempt": 2,
+    "new_remainder": -1,
+    "old_remainder": -1
+   },
+   {
+    "attempt": 3,
+    "new_remainder": -1,
+    "old_remainder": -1
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What do you drink when you are thirsty?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What color is snow?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "How many wheels does a car have?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": -1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": -1,
+  "reached_zero_new_rule": false
+ },
+ {
+  "question": "What do caterpillars turn into?",
+  "tries": [
+   {
+    "attempt": 1,
+    "new_remainder": 1,
+    "old_remainder": 0
+   }
+  ],
+  "final_new_remainder": 1,
+  "reached_zero_new_rule": false
+ }
+]

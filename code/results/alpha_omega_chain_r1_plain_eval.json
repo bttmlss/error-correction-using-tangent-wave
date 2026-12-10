@@ -1,0 +1,194 @@
+[
+ {
+  "question": "Is the grass green?",
+  "target": "yes",
+  "output": "Yes, the grass is green.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the sky blue?",
+  "target": "yes",
+  "output": "Yes, the sky is blue.",
+  "remainder": 0
+ },
+ {
+  "question": "Is fire hot?",
+  "target": "yes",
+  "output": "Yes, fire is hot.",
+  "remainder": 0
+ },
+ {
+  "question": "Is ice cold?",
+  "target": "yes",
+  "output": "Yes, ice is cold.",
+  "remainder": 0
+ },
+ {
+  "question": "Do birds fly?",
+  "target": "yes",
+  "output": "Yes, birds fly.",
+  "remainder": 0
+ },
+ {
+  "question": "Do fish swim?",
+  "target": "yes",
+  "output": "Yes, fish swim.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the sun hot?",
+  "target": "yes",
+  "output": "Yes, the sun is very hot.",
+  "remainder": 0
+ },
+ {
+  "question": "Is snow white?",
+  "target": "yes",
+  "output": "Yes, snow is white.",
+  "remainder": 0
+ },
+ {
+  "question": "Do dogs bark?",
+  "target": "yes",
+  "output": "Yes, dogs bark.",
+  "remainder": 0
+ },
+ {
+  "question": "Do cats meow?",
+  "target": "yes",
+  "output": "Yes, cats meow.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the grass purple?",
+  "target": "no",
+  "output": "No, the grass is not purple.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the sky green?",
+  "target": "no",
+  "output": "No, the sky is not green.",
+  "remainder": 0
+ },
+ {
+  "question": "Do pigs fly?",
+  "target": "no",
+  "output": "No, pigs do not fly.",
+  "remainder": 0
+ },
+ {
+  "question": "Is ice hot?",
+  "target": "no",
+  "output": "No, ice is not hot.",
+  "remainder": 0
+ },
+ {
+  "question": "Is water dry?",
+  "target": "no",
+  "output": "No, water is not dry; it is liquid.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the sun cold?",
+  "target": "no",
+  "output": "No, the sun is not cold; it is very hot.",
+  "remainder": 0
+ },
+ {
+  "question": "Is snow black?",
+  "target": "no",
+  "output": "No, snow is white.",
+  "remainder": 0
+ },
+ {
+  "question": "Do fish fly?",
+  "target": "no",
+  "output": "No, fish do not fly.",
+  "remainder": 0
+ },
+ {
+  "question": "Do dogs meow?",
+  "target": "no",
+  "output": "No, dogs do not meow.",
+  "remainder": 0
+ },
+ {
+  "question": "Is sugar salty?",
+  "target": "no",
+  "output": "No, sugar is not salty.",
+  "remainder": 0
+ },
+ {
+  "question": "What color is the sky?",
+  "target": "blue",
+  "output": "The sky is blue.",
+  "remainder": 0
+ },
+ {
+  "question": "What color is the grass?",
+  "target": "green",
+  "output": "The grass is green.",
+  "remainder": 0
+ },
+ {
+  "question": "How many legs does a dog have?",
+  "target": "four",
+  "output": "A dog has four legs.",
+  "remainder": 0
+ },
+ {
+  "question": "What sound does a cow make?",
+  "target": "moo",
+  "output": "A cow makes the sound \"moo.\"",
+  "remainder": 0
+ },
+ {
+  "question": "What sound does a duck make?",
+  "target": "quack",
+  "output": "A duck makes the sound \"quack.\"",
+  "remainder": 0
+ },
+ {
+  "question": "What do bees make?",
+  "target": "honey",
+  "output": "Bees make honey.",
+  "remainder": 0
+ },
+ {
+  "question": "What color is the sun?",
+  "target": "yellow",
+  "output": "The sun is yellow/orange/red.",
+  "remainder": 0
+ },
+ {
+  "question": "How many days are in a week?",
+  "target": "seven",
+  "output": "There are seven days in a week.",
+  "remainder": 0
+ },
+ {
+  "question": "What do you drink when you are thirsty?",
+  "target": "water",
+  "output": "When I am thirsty, I drink water.",
+  "remainder": 0
+ },
+ {
+  "question": "What color is snow?",
+  "target": "white",
+  "output": "Snow is white.",
+  "remainder": 0
+ },
+ {
+  "question": "How many wheels does a car have?",
+  "target": "four",
+  "output": "A car has four wheels.",
+  "remainder": 0
+ },
+ {
+  "question": "What do caterpillars turn into?",
+  "target": "butterflies",
+  "output": "Caterpillars turn into butterflies or moths.",
+  "remainder": 0
+ }
+]

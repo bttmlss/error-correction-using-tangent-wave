@@ -1,0 +1,226 @@
+[
+ {
+  "question": "Is the grass green?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is the sky blue?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is fire hot?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is ice cold?",
+  "target_residual": -1,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 1
+ },
+ {
+  "question": "Do birds fly?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Do fish swim?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is the sun hot?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is snow white?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Do dogs bark?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Do cats meow?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is the grass purple?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is the sky green?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Do pigs fly?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is ice hot?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is water dry?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is the sun cold?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Is snow black?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Do fish fly?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "Do dogs meow?",
+  "target_residual": 1,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": -1
+ },
+ {
+  "question": "Is sugar salty?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What color is the sky?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What color is the grass?",
+  "target_residual": -1,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 1
+ },
+ {
+  "question": "How many legs does a dog have?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What sound does a cow make?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What sound does a duck make?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What do bees make?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What color is the sun?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "How many days are in a week?",
+  "target_residual": -1,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 1
+ },
+ {
+  "question": "What do you drink when you are thirsty?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What color is snow?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "How many wheels does a car have?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ },
+ {
+  "question": "What do caterpillars turn into?",
+  "target_residual": 0,
+  "output": "0",
+  "output_residual": 0,
+  "remainder": 0
+ }
+]

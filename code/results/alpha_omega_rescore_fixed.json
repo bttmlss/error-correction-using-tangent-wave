@@ -1,0 +1,114 @@
+{
+ "set 1 base (first loop)": {
+  "file": "alpha_omega_question_results_pre_inject.json",
+  "old": 28,
+  "new": 29,
+  "n": 32,
+  "flips": [
+   {
+    "question": "How many days are in a week?",
+    "target": "seven",
+    "output": "There are 7 days in a week.<|im_end|>",
+    "old": -1,
+    "new": 0
+   }
+  ]
+ },
+ "set 1 plain LoRA": {
+  "file": "alpha_omega_lora_eval.json",
+  "old": 31,
+  "new": 32,
+  "n": 32,
+  "flips": [
+   {
+    "question": "How many days are in a week?",
+    "target": "seven",
+    "output": "There are 7 days in a week.",
+    "old": -1,
+    "new": 0
+   }
+  ]
+ },
+ "set 1 meridian LoRA": {
+  "file": "alpha_omega_meridian_eval.json",
+  "old": 31,
+  "new": 32,
+  "n": 32,
+  "flips": [
+   {
+    "question": "How many days are in a week?",
+    "target": "seven",
+    "output": "There are 7 days in a week.",
+    "old": -1,
+    "new": 0
+   }
+  ]
+ },
+ "set 1 chained r1 plain": {
+  "file": "alpha_omega_chain_r1_plain_eval.json",
+  "old": 32,
+  "new": 32,
+  "n": 32,
+  "flips": []
+ },
+ "set 2 base": {
+  "file": "alpha_omega_set2_base_eval.json",
+  "old": 27,
+  "new": 28,
+  "n": 32,
+  "flips": [
+   {
+    "question": "How many months are in a year?",
+    "target": "twelve",
+    "output": "There are 12 months in a year.",
+    "old": -1,
+    "new": 0
+   }
+  ]
+ },
+ "set 2 adapter": {
+  "file": "alpha_omega_set2_adapter_eval.json",
+  "old": 30,
+  "new": 31,
+  "n": 32,
+  "flips": [
+   {
+    "question": "How many months are in a year?",
+    "target": "twelve",
+    "output": "There are 12 months in a year.",
+    "old": -1,
+    "new": 0
+   }
+  ]
+ },
+ "set 3 base": {
+  "file": "alpha_omega_set3_base_eval.json",
+  "old": 31,
+  "new": 32,
+  "n": 32,
+  "flips": [
+   {
+    "question": "How many sides does a triangle have?",
+    "target": "3",
+    "output": "A triangle has three sides.",
+    "old": -1,
+    "new": 0
+   }
+  ]
+ },
+ "set 3 adapter": {
+  "file": "alpha_omega_set3_adapter_eval.json",
+  "old": 31,
+  "new": 32,
+  "n": 32,
+  "flips": [
+   {
+    "question": "How many sides does a triangle have?",
+    "target": "3",
+    "output": "A triangle has three sides.",
+    "old": -1,
+    "new": 0
+   }
+  ]
+ }
+}

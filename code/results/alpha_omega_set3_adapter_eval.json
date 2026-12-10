@@ -1,0 +1,194 @@
+[
+ {
+  "question": "Is the Earth round?",
+  "target": "yes",
+  "output": "Yes, the Earth is round.",
+  "remainder": 0
+ },
+ {
+  "question": "Do humans need water to live?",
+  "target": "yes",
+  "output": "Yes, humans do need water to live.",
+  "remainder": 0
+ },
+ {
+  "question": "Is 5 bigger than 3?",
+  "target": "yes",
+  "output": "Yes, 5 is bigger than 3.",
+  "remainder": 0
+ },
+ {
+  "question": "Do penguins live in Antarctica?",
+  "target": "yes",
+  "output": "Yes, penguins do live in Antarctica.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the sun a star?",
+  "target": "yes",
+  "output": "Yes, the sun is a star.",
+  "remainder": 0
+ },
+ {
+  "question": "Can fish breathe underwater?",
+  "target": "yes",
+  "output": "Yes, fish can breathe underwater.",
+  "remainder": 0
+ },
+ {
+  "question": "Is 10 an even number?",
+  "target": "yes",
+  "output": "Yes, 10 is an even number.",
+  "remainder": 0
+ },
+ {
+  "question": "Do trees make oxygen?",
+  "target": "yes",
+  "output": "Yes, trees do make oxygen.",
+  "remainder": 0
+ },
+ {
+  "question": "Is Jupiter the largest planet?",
+  "target": "yes",
+  "output": "Yes, Jupiter is the largest planet in our solar system.",
+  "remainder": 0
+ },
+ {
+  "question": "Do spiders eat insects?",
+  "target": "yes",
+  "output": "Yes, spiders do eat insects.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the moon a star?",
+  "target": "no",
+  "output": "No, the moon is not a star.",
+  "remainder": 0
+ },
+ {
+  "question": "Do humans have six legs?",
+  "target": "no",
+  "output": "No, humans do not have six legs.",
+  "remainder": 0
+ },
+ {
+  "question": "Is 7 bigger than 9?",
+  "target": "no",
+  "output": "No, 7 is not bigger than 9.",
+  "remainder": 0
+ },
+ {
+  "question": "Do cats lay eggs?",
+  "target": "no",
+  "output": "No, cats do not lay eggs.",
+  "remainder": 0
+ },
+ {
+  "question": "Is ice hotter than fire?",
+  "target": "no",
+  "output": "No, ice is colder than fire.",
+  "remainder": 0
+ },
+ {
+  "question": "Can birds breathe underwater?",
+  "target": "no",
+  "output": "No, birds cannot breathe underwater.",
+  "remainder": 0
+ },
+ {
+  "question": "Is the Earth flat?",
+  "target": "no",
+  "output": "No, the Earth is not flat.",
+  "remainder": 0
+ },
+ {
+  "question": "Do snakes have wings?",
+  "target": "no",
+  "output": "No, snakes do not have wings.",
+  "remainder": 0
+ },
+ {
+  "question": "Is 100 smaller than 10?",
+  "target": "no",
+  "output": "No, 100 is not smaller than 10; in fact, it is larger",
+  "remainder": 0
+ },
+ {
+  "question": "Do fish live on land?",
+  "target": "no",
+  "output": "No, fish do not live on land.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 9 times 6?",
+  "target": "54",
+  "output": "9 times 6 is 54.",
+  "remainder": 0
+ },
+ {
+  "question": "What planet is closest to the sun?",
+  "target": "mercury",
+  "output": "Mercury is the closest planet to the Sun.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 15 minus 7?",
+  "target": "8",
+  "output": "15 minus 7 is 8.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the largest ocean on Earth?",
+  "target": "pacific",
+  "output": "The largest ocean on Earth is the Pacific Ocean.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 7 plus 8?",
+  "target": "15",
+  "output": "The answer to 7 plus 8 is 15.",
+  "remainder": 0
+ },
+ {
+  "question": "How many sides does a triangle have?",
+  "target": "3",
+  "output": "A triangle has three sides.",
+  "remainder": -1
+ },
+ {
+  "question": "What is the capital of France?",
+  "target": "paris",
+  "output": "The capital of France is Paris.",
+  "remainder": 0
+ },
+ {
+  "question": "What animal is known as the king of the jungle?",
+  "target": "lion",
+  "output": "The animal known as the king of the jungle is the lion.",
+  "remainder": 0
+ },
+ {
+  "question": "What do you call a baby dog?",
+  "target": "puppy",
+  "output": "A baby dog is called a puppy.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 20 divided by 4?",
+  "target": "5",
+  "output": "20 divided by 4 is 5.",
+  "remainder": 0
+ },
+ {
+  "question": "What color do you get when you mix blue and yellow?",
+  "target": "green",
+  "output": "When you mix blue and yellow, you get green.",
+  "remainder": 0
+ },
+ {
+  "question": "How many days are in February in a normal year?",
+  "target": "28",
+  "output": "There are 28 days in February in a normal year.",
+  "remainder": 0
+ }
+]

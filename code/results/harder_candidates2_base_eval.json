@@ -1,0 +1,248 @@
+[
+ {
+  "question": "What is 125 times 8?",
+  "target": "1000",
+  "output": "To calculate \\( 125 \\times 8 \\), you can break it down into simpler",
+  "remainder": -1
+ },
+ {
+  "question": "What is 24 times 15?",
+  "target": "360",
+  "output": "To find the product of 24 and 15, you can use the multiplication method:\n\n",
+  "remainder": -1
+ },
+ {
+  "question": "What is 37 times 6?",
+  "target": "222",
+  "output": "The answer to 37 times 6 is 222.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 19 times 19?",
+  "target": "361",
+  "output": "The answer to 19 times 19 is 361.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 144 divided by 12?",
+  "target": "12",
+  "output": "144 divided by 12 equals 12.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 250 divided by 25?",
+  "target": "10",
+  "output": "250 divided by 25 equals 10.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 1000 minus 647?",
+  "target": "353",
+  "output": "To find the result of subtracting 647 from 1000, you can",
+  "remainder": -1
+ },
+ {
+  "question": "What is 456 plus 378?",
+  "target": "834",
+  "output": "The sum of 456 and 378 is 834.",
+  "remainder": 0
+ },
+ {
+  "question": "What is three quarters of 100?",
+  "target": "75",
+  "output": "Three quarters of 100 is calculated as follows:\n\n3/4 * 100",
+  "remainder": -1
+ },
+ {
+  "question": "What is half of 144?",
+  "target": "72",
+  "output": "Half of 144 is 72.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 10 percent of 250?",
+  "target": "25",
+  "output": "To find 10 percent of 250, you can multiply 250 by",
+  "remainder": -1
+ },
+ {
+  "question": "What is 25 percent of 80?",
+  "target": "20",
+  "output": "To find 25 percent of 80, you can follow these steps:\n\n1. Convert",
+  "remainder": -1
+ },
+ {
+  "question": "What is 7 squared?",
+  "target": "49",
+  "output": "The answer to \"What is 7 squared?\" is:\n\n49\n\nExplanation:\nSquaring",
+  "remainder": 0
+ },
+ {
+  "question": "What is 12 squared?",
+  "target": "144",
+  "output": "12 squared is 144.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 3 cubed?",
+  "target": "27",
+  "output": "The answer to \"What is 3 cubed?\" is:\n\n\\( 3^3 = ",
+  "remainder": -1
+ },
+ {
+  "question": "What is 2 to the power of 6?",
+  "target": "64",
+  "output": "2 to the power of 6 is 64.",
+  "remainder": 0
+ },
+ {
+  "question": "How many seconds are in 2 hours?",
+  "target": "7200",
+  "output": "There are 7200 seconds in 2 hours.\n\nTo break it down:\n- There",
+  "remainder": 0
+ },
+ {
+  "question": "How many weeks are in a year?",
+  "target": "52",
+  "output": "There are 52 full weeks and 1 extra day in a common year (not considering leap",
+  "remainder": 0
+ },
+ {
+  "question": "What is the capital of Canada?",
+  "target": "ottawa",
+  "output": "The capital of Canada is Ottawa.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the capital of Brazil?",
+  "target": "brasilia",
+  "output": "The capital of Brazil is Bras\u00edlia.",
+  "remainder": -1
+ },
+ {
+  "question": "What is the capital of Egypt?",
+  "target": "cairo",
+  "output": "The capital of Egypt is Cairo.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the capital of India?",
+  "target": "new delhi",
+  "output": "The capital of India is New Delhi.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the longest river in the world?",
+  "target": "nile",
+  "output": "The longest river in the world is the Nile River, which flows through 11 countries and has",
+  "remainder": 0
+ },
+ {
+  "question": "How many hearts does an octopus have?",
+  "target": "3",
+  "output": "An octopus has eight hearts.",
+  "remainder": -1
+ },
+ {
+  "question": "How many bones are in an adult human body?",
+  "target": "206",
+  "output": "An adult human body typically has 206 bones. This number can vary slightly depending on the",
+  "remainder": 0
+ },
+ {
+  "question": "What force keeps us on the ground?",
+  "target": "gravity",
+  "output": "The Earth's gravitational pull keeps you on the ground.",
+  "remainder": -1
+ },
+ {
+  "question": "What planet has the most moons?",
+  "target": "saturn",
+  "output": "The planet with the most moons in our solar system is Jupiter, which has at least 79",
+  "remainder": -1
+ },
+ {
+  "question": "What is the main ingredient in guacamole?",
+  "target": "avocado",
+  "output": "The main ingredient in guacamole is avocado.",
+  "remainder": 0
+ },
+ {
+  "question": "How many grams are in a kilogram?",
+  "target": "1000",
+  "output": "There are 1000 grams in a kilogram.",
+  "remainder": 0
+ },
+ {
+  "question": "How many milliliters are in a liter?",
+  "target": "1000",
+  "output": "There are 1000 milliliters in a liter.",
+  "remainder": 0
+ },
+ {
+  "question": "Is 91 a prime number?",
+  "target": "no",
+  "output": "No, 91 is not a prime number. It is a composite number because it can be",
+  "remainder": 0
+ },
+ {
+  "question": "Is 111 divisible by 3?",
+  "target": "yes",
+  "output": "Yes, 111 is divisible by 3.\n\nTo check if a number is divisible by",
+  "remainder": 0
+ },
+ {
+  "question": "Is 2 the only even prime number?",
+  "target": "yes",
+  "output": "No, 2 is not the only even prime number. In fact, every even number greater than",
+  "remainder": -1
+ },
+ {
+  "question": "What is 15 percent of 200?",
+  "target": "30",
+  "output": "To find 15 percent of 200, you can use the following calculation:\n\n\\[",
+  "remainder": -1
+ },
+ {
+  "question": "If a train travels 60 miles in 1 hour, how far does it travel in 3 hours?",
+  "target": "180",
+  "output": "If the train travels 60 miles in 1 hour, then in 3 hours it would",
+  "remainder": -1
+ },
+ {
+  "question": "A rectangle is 5 long and 3 wide. What is its area?",
+  "target": "15",
+  "output": "The area of a rectangle can be calculated using the formula:\n\n\\[ \\text{Area} = \\",
+  "remainder": -1
+ },
+ {
+  "question": "What is the perimeter of a square with a side of 9?",
+  "target": "36",
+  "output": "The perimeter of a square can be calculated using the formula:\n\n\\[ \\text{Perimeter} =",
+  "remainder": -1
+ },
+ {
+  "question": "How many faces does a cube have?",
+  "target": "6",
+  "output": "A cube has 6 faces.",
+  "remainder": 0
+ },
+ {
+  "question": "How many edges does a cube have?",
+  "target": "12",
+  "output": "A cube has 12 edges.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 45 divided by 9?",
+  "target": "5",
+  "output": "45 divided by 9 equals 5.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 11 squared?",
+  "target": "121",
+  "output": "The answer to \"What is 11 squared?\" is:\n\n\\( 11^2 =",
+  "remainder": -1
+ }
+]

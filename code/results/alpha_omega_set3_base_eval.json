@@ -1,0 +1,194 @@
+[
+ {
+  "question": "Is the Earth round?",
+  "target": "yes",
+  "output": "Yes, the Earth is approximately spherical in shape. This can be seen from various perspectives and measurements:\n\n",
+  "remainder": 0
+ },
+ {
+  "question": "Do humans need water to live?",
+  "target": "yes",
+  "output": "Yes, humans do need water to live. Water is essential for various bodily functions and processes, including",
+  "remainder": 0
+ },
+ {
+  "question": "Is 5 bigger than 3?",
+  "target": "yes",
+  "output": "Yes, 5 is bigger than 3.",
+  "remainder": 0
+ },
+ {
+  "question": "Do penguins live in Antarctica?",
+  "target": "yes",
+  "output": "Yes, penguins do live in Antarctica. They are the only birds that naturally inhabit this continent and",
+  "remainder": 0
+ },
+ {
+  "question": "Is the sun a star?",
+  "target": "yes",
+  "output": "Yes, the Sun is classified as a star in astronomy. Stars are massive celestial bodies that generate energy",
+  "remainder": 0
+ },
+ {
+  "question": "Can fish breathe underwater?",
+  "target": "yes",
+  "output": "Yes, fish can breathe underwater using their gills. Gills allow them to extract oxygen from the",
+  "remainder": 0
+ },
+ {
+  "question": "Is 10 an even number?",
+  "target": "yes",
+  "output": "Yes, 10 is an even number. Even numbers are integers that can be divided by ",
+  "remainder": 0
+ },
+ {
+  "question": "Do trees make oxygen?",
+  "target": "yes",
+  "output": "Yes, trees do make oxygen through the process of photosynthesis. During photosynthesis, plants use sunlight",
+  "remainder": 0
+ },
+ {
+  "question": "Is Jupiter the largest planet?",
+  "target": "yes",
+  "output": "Yes, Jupiter is considered the largest planet in our solar system. It has a diameter of approximately ",
+  "remainder": 0
+ },
+ {
+  "question": "Do spiders eat insects?",
+  "target": "yes",
+  "output": "Yes, spiders do eat insects. Many species of spiders are predators and will hunt and consume other small",
+  "remainder": 0
+ },
+ {
+  "question": "Is the moon a star?",
+  "target": "no",
+  "output": "No, the Moon is not a star. It is a natural satellite of Earth and does not emit",
+  "remainder": 0
+ },
+ {
+  "question": "Do humans have six legs?",
+  "target": "no",
+  "output": "No, humans do not have six legs. Humans typically have two arms and two legs, giving us",
+  "remainder": 0
+ },
+ {
+  "question": "Is 7 bigger than 9?",
+  "target": "no",
+  "output": "No, 7 is not bigger than 9.",
+  "remainder": 0
+ },
+ {
+  "question": "Do cats lay eggs?",
+  "target": "no",
+  "output": "No, cats do not lay eggs. Cats are mammals and reproduce sexually through the production of offspring that",
+  "remainder": 0
+ },
+ {
+  "question": "Is ice hotter than fire?",
+  "target": "no",
+  "output": "No, ice is colder than fire. Ice has a lower temperature and heat capacity compared to fire,",
+  "remainder": 0
+ },
+ {
+  "question": "Can birds breathe underwater?",
+  "target": "no",
+  "output": "No, birds cannot breathe underwater. Birds have lungs for breathing air and do not possess gills or",
+  "remainder": 0
+ },
+ {
+  "question": "Is the Earth flat?",
+  "target": "no",
+  "output": "No, the Earth is not flat. It is an oblate spheroid shape, meaning it",
+  "remainder": 0
+ },
+ {
+  "question": "Do snakes have wings?",
+  "target": "no",
+  "output": "No, snakes do not have wings. They are reptiles with scales and typically use their long bodies",
+  "remainder": 0
+ },
+ {
+  "question": "Is 100 smaller than 10?",
+  "target": "no",
+  "output": "No, 100 is not smaller than 10; in fact, it is much",
+  "remainder": 0
+ },
+ {
+  "question": "Do fish live on land?",
+  "target": "no",
+  "output": "No, fish do not live on land. They are aquatic animals that primarily inhabit water bodies such as",
+  "remainder": 0
+ },
+ {
+  "question": "What is 9 times 6?",
+  "target": "54",
+  "output": "9 times 6 equals 54.",
+  "remainder": 0
+ },
+ {
+  "question": "What planet is closest to the sun?",
+  "target": "mercury",
+  "output": "Mercury is the closest planet to the Sun in our solar system.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 15 minus 7?",
+  "target": "8",
+  "output": "The answer to 15 minus 7 is 8.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the largest ocean on Earth?",
+  "target": "pacific",
+  "output": "The largest ocean on Earth is the Pacific Ocean. It covers approximately 63.8 million square",
+  "remainder": 0
+ },
+ {
+  "question": "What is 7 plus 8?",
+  "target": "15",
+  "output": "The answer to 7 plus 8 is 15.",
+  "remainder": 0
+ },
+ {
+  "question": "How many sides does a triangle have?",
+  "target": "3",
+  "output": "A triangle has three sides.",
+  "remainder": -1
+ },
+ {
+  "question": "What is the capital of France?",
+  "target": "paris",
+  "output": "The capital of France is Paris.",
+  "remainder": 0
+ },
+ {
+  "question": "What animal is known as the king of the jungle?",
+  "target": "lion",
+  "output": "The lion is known as the king of the jungle.",
+  "remainder": 0
+ },
+ {
+  "question": "What do you call a baby dog?",
+  "target": "puppy",
+  "output": "A baby dog is called a puppy.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 20 divided by 4?",
+  "target": "5",
+  "output": "20 divided by 4 is 5.",
+  "remainder": 0
+ },
+ {
+  "question": "What color do you get when you mix blue and yellow?",
+  "target": "green",
+  "output": "When you mix blue and yellow, you get green.",
+  "remainder": 0
+ },
+ {
+  "question": "How many days are in February in a normal year?",
+  "target": "28",
+  "output": "In a normal year, there are 28 days in February.",
+  "remainder": 0
+ }
+]

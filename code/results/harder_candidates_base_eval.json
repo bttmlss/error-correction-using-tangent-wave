@@ -1,0 +1,290 @@
+[
+ {
+  "question": "What is 12 times 8?",
+  "target": "96",
+  "output": "12 times 8 equals 96.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 13 times 7?",
+  "target": "91",
+  "output": "The answer to 13 times 7 is 91.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 11 times 9?",
+  "target": "99",
+  "output": "The answer to 11 times 9 is 99.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 14 times 6?",
+  "target": "84",
+  "output": "The answer to 14 times 6 is 84.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 17 times 5?",
+  "target": "85",
+  "output": "The answer to 17 times 5 is 85.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 16 times 4?",
+  "target": "64",
+  "output": "16 times 4 equals 64.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 47 plus 38?",
+  "target": "85",
+  "output": "The sum of 47 and 38 is 85.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 92 minus 57?",
+  "target": "35",
+  "output": "To find the result of 92 minus 57, you subtract 57 from ",
+  "remainder": -1
+ },
+ {
+  "question": "What is 63 plus 29?",
+  "target": "92",
+  "output": "The sum of 63 and 29 is 92.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 74 minus 38?",
+  "target": "36",
+  "output": "To find the result of 74 minus 38, you can perform the subtraction:\n\n7",
+  "remainder": -1
+ },
+ {
+  "question": "What is 96 divided by 8?",
+  "target": "12",
+  "output": "96 divided by 8 equals 12.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 84 divided by 7?",
+  "target": "12",
+  "output": "84 divided by 7 equals 12.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 72 divided by 9?",
+  "target": "8",
+  "output": "72 divided by 9 equals 8.",
+  "remainder": 0
+ },
+ {
+  "question": "What is 3 times 4 plus 5?",
+  "target": "17",
+  "output": "To solve the problem of multiplying 3 by 4 and then adding 5, follow these steps",
+  "remainder": -1
+ },
+ {
+  "question": "What is 20 minus 6 times 2?",
+  "target": "8",
+  "output": "To solve the expression \"20 minus 6 times 2\", you need to follow the order",
+  "remainder": -1
+ },
+ {
+  "question": "Sara has 3 bags with 6 apples each. How many apples does she have?",
+  "target": "18",
+  "output": "Sara has 18 apples in total because 3 bags * 6 apples per bag =",
+  "remainder": 0
+ },
+ {
+  "question": "How many eggs are in a dozen?",
+  "target": "12",
+  "output": "There are 12 eggs in a dozen.",
+  "remainder": 0
+ },
+ {
+  "question": "How many hours are in 2 days?",
+  "target": "48",
+  "output": "There are 48 hours in 2 days.",
+  "remainder": 0
+ },
+ {
+  "question": "What is half of 50?",
+  "target": "25",
+  "output": "Half of 50 is 25.",
+  "remainder": 0
+ },
+ {
+  "question": "What is double 16?",
+  "target": "32",
+  "output": "I'm sorry, but \"double 16\" doesn't have a specific meaning or context that",
+  "remainder": -1
+ },
+ {
+  "question": "How many nickels make a dollar?",
+  "target": "20",
+  "output": "There are 20 nickels in a dollar.",
+  "remainder": 0
+ },
+ {
+  "question": "How many quarters are in 2 dollars?",
+  "target": "8",
+  "output": "There are 8 quarters in 2 dollars.\n\nHere's the reasoning:\n- A quarter is worth",
+  "remainder": 0
+ },
+ {
+  "question": "How many minutes are in 3 hours?",
+  "target": "180",
+  "output": "There are 180 minutes in 3 hours.",
+  "remainder": 0
+ },
+ {
+  "question": "How many months are in 5 years?",
+  "target": "60",
+  "output": "There are 12 months in one year. Therefore, in 5 years, there would be",
+  "remainder": -1
+ },
+ {
+  "question": "How many days are in 2 weeks?",
+  "target": "14",
+  "output": "There are 14 days in 2 weeks.",
+  "remainder": 0
+ },
+ {
+  "question": "How many sides does a hexagon have?",
+  "target": "6",
+  "output": "A hexagon has six sides.",
+  "remainder": 0
+ },
+ {
+  "question": "How many sides does an octagon have?",
+  "target": "8",
+  "output": "An octagon has 8 sides.",
+  "remainder": 0
+ },
+ {
+  "question": "How many continents are on Earth?",
+  "target": "7",
+  "output": "There are seven continents on Earth:\n\n1. Asia\n2. Africa\n3. North America\n",
+  "remainder": 0
+ },
+ {
+  "question": "How many colors are in a rainbow?",
+  "target": "7",
+  "output": "A rainbow typically contains seven colors of the visible spectrum: red, orange, yellow, green, blue",
+  "remainder": 0
+ },
+ {
+  "question": "How many legs does a spider have?",
+  "target": "8",
+  "output": "A spider has eight legs.",
+  "remainder": 0
+ },
+ {
+  "question": "How many planets are in our solar system?",
+  "target": "8",
+  "output": "There are eight planets in the solar system as of now:\n\n1. Mercury\n2. Venus\n",
+  "remainder": 0
+ },
+ {
+  "question": "What is the capital of Australia?",
+  "target": "canberra",
+  "output": "The capital of Australia is Canberra.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the capital of Japan?",
+  "target": "tokyo",
+  "output": "The capital of Japan is Tokyo.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the largest hot desert in the world?",
+  "target": "sahara",
+  "output": "The largest hot desert in the world is the Sahara Desert.\n\nKey points about the Sahara Desert:\n\n1",
+  "remainder": 0
+ },
+ {
+  "question": "What is the fastest land animal?",
+  "target": "cheetah",
+  "output": "The fastest land animal is the cheetah (also known as the \"royal cat\"). It",
+  "remainder": 0
+ },
+ {
+  "question": "What is the largest animal in the world?",
+  "target": "blue whale",
+  "output": "The largest animal in the world is the blue whale (Balaenoptera musculus). Adult",
+  "remainder": 0
+ },
+ {
+  "question": "What planet is known as the Red Planet?",
+  "target": "mars",
+  "output": "The planet known as the Red Planet is Mars.",
+  "remainder": 0
+ },
+ {
+  "question": "What is the hottest planet in our solar system?",
+  "target": "venus",
+  "output": "The hottest planet in our solar system is Venus.\n\nVenus has an average surface temperature of about ",
+  "remainder": 0
+ },
+ {
+  "question": "What gas do plants absorb from the air?",
+  "target": "carbon dioxide",
+  "output": "Plants absorb carbon dioxide (CO2) from the air through their leaves and use it in photos",
+  "remainder": 0
+ },
+ {
+  "question": "Is 97 a prime number?",
+  "target": "yes",
+  "output": "No, 97 is not a prime number. It is divisible by 1 and itself (",
+  "remainder": -1
+ },
+ {
+  "question": "Is 100 divisible by 7?",
+  "target": "no",
+  "output": "No, 100 is not divisible by 7.",
+  "remainder": 0
+ },
+ {
+  "question": "Is zero an even number?",
+  "target": "yes",
+  "output": "Yes, zero is considered an even number. According to the definition of even numbers, which are integers",
+  "remainder": 0
+ },
+ {
+  "question": "Can a triangle have two right angles?",
+  "target": "no",
+  "output": "No, a triangle cannot have two right angles. By definition, the sum of the interior angles in",
+  "remainder": 0
+ },
+ {
+  "question": "Is Pluto a planet?",
+  "target": "no",
+  "output": "No, Pluto is not considered a planet in our current understanding of planetary classification. In 20",
+  "remainder": 0
+ },
+ {
+  "question": "Is the square root of 144 twelve?",
+  "target": "yes",
+  "output": "Yes, the square root of 144 is indeed twelve.\n\nTo verify this:\n\n\\[ \\",
+  "remainder": 0
+ },
+ {
+  "question": "Is 51 divisible by 4?",
+  "target": "no",
+  "output": "No, 51 is not divisible by 4.\n\nTo explain further:\n- A number is",
+  "remainder": 0
+ },
+ {
+  "question": "Is 81 a square number?",
+  "target": "yes",
+  "output": "Yes, 81 is a square number.\n\nExplanation:\nA square number (or perfect square)",
+  "remainder": 0
+ },
+ {
+  "question": "Do penguins live at the North Pole?",
+  "target": "no",
+  "output": "No, penguins do not live at the North Pole. Penguins are native to the southern hemisphere and",
+  "remainder": 0
+ }
+]

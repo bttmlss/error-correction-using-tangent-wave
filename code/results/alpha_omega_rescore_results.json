@@ -1,0 +1,322 @@
+[
+ {
+  "question": "Is the grass green?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is the sky blue?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": " which",
+  "last_float": 120.09375,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is fire hot?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is ice cold?",
+  "target": "yes",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": " point",
+  "last_float": 134.125,
+  "old_remainder": -1,
+  "new_remainder": 1
+ },
+ {
+  "question": "Do birds fly?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Do fish swim?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is the sun hot?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": " degrees",
+  "last_float": 120.28125,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is snow white?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Do dogs bark?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": " vocal",
+  "last_float": 114.8125,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Do cats meow?",
+  "target": "yes",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": " communicate",
+  "last_float": 138.15625,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is the grass purple?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": ",",
+  "last_float": 121.3125,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is the sky green?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": " scattering",
+  "last_float": 89.28125,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Do pigs fly?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is ice hot?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": " than",
+  "last_float": 136.8125,
+  "old_remainder": 0,
+  "new_remainder": 1
+ },
+ {
+  "question": "Is water dry?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": ".",
+  "last_float": 122.34375,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is the sun cold?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": " temperature",
+  "last_float": 113.875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is snow black?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": " of",
+  "last_float": 121.53125,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Do fish fly?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": " to",
+  "last_float": 124.8125,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "Do dogs meow?",
+  "target": "no",
+  "seed_token": "Yes",
+  "seed_float": 162.0,
+  "last_token": " Me",
+  "last_float": 120.59375,
+  "old_remainder": 1,
+  "new_remainder": -1
+ },
+ {
+  "question": "Is sugar salty?",
+  "target": "no",
+  "seed_token": "No",
+  "seed_float": 128.78125,
+  "last_token": " baking",
+  "last_float": 111.75,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "What color is the sky?",
+  "target": "blue",
+  "seed_token": "The",
+  "seed_float": 113.59375,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": 1
+ },
+ {
+  "question": "What color is the grass?",
+  "target": "green",
+  "seed_token": "The",
+  "seed_float": 113.59375,
+  "last_token": " colors",
+  "last_float": 112.6875,
+  "old_remainder": -1,
+  "new_remainder": -0.90625
+ },
+ {
+  "question": "How many legs does a dog have?",
+  "target": "four",
+  "seed_token": "A",
+  "seed_float": 147.5,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "What sound does a cow make?",
+  "target": "moo",
+  "seed_token": "The",
+  "seed_float": 113.59375,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": 1
+ },
+ {
+  "question": "What sound does a duck make?",
+  "target": "quack",
+  "seed_token": "The",
+  "seed_float": 113.59375,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": 1
+ },
+ {
+  "question": "What do bees make?",
+  "target": "honey",
+  "seed_token": "Be",
+  "seed_float": 134.09375,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "What color is the sun?",
+  "target": "yellow",
+  "seed_token": "The",
+  "seed_float": 113.59375,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": 1
+ },
+ {
+  "question": "How many days are in a week?",
+  "target": "seven",
+  "seed_token": "There",
+  "seed_float": 134.34375,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": -1,
+  "new_remainder": -1
+ },
+ {
+  "question": "What do you drink when you are thirsty?",
+  "target": "water",
+  "seed_token": "Water",
+  "seed_float": 122.53125,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": 1
+ },
+ {
+  "question": "What color is snow?",
+  "target": "white",
+  "seed_token": "Snow",
+  "seed_float": 123.46875,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": 1
+ },
+ {
+  "question": "How many wheels does a car have?",
+  "target": "four",
+  "seed_token": "A",
+  "seed_float": 147.5,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": -1
+ },
+ {
+  "question": "What do caterpillars turn into?",
+  "target": "butterflies",
+  "seed_token": "C",
+  "seed_float": 116.0625,
+  "last_token": "<|im_end|>",
+  "last_float": 125.1875,
+  "old_remainder": 0,
+  "new_remainder": 1
+ }
+]
