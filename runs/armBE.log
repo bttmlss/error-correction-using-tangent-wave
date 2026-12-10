@@ -1,0 +1,167 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:  15%|█▌        | 51/338 [00:00<00:00, 506.21it/s]Loading weights:  30%|███       | 102/338 [00:00<00:00, 458.77it/s]Loading weights:  44%|████▍     | 149/338 [00:00<00:00, 396.03it/s]Loading weights:  56%|█████▌    | 190/338 [00:00<00:00, 379.23it/s]Loading weights:  68%|██████▊   | 229/338 [00:00<00:00, 364.62it/s]Loading weights:  79%|███████▊  | 266/338 [00:00<00:00, 357.49it/s]Loading weights:  89%|████████▉ | 302/338 [00:00<00:00, 341.85it/s]Loading weights: 100%|█████████▉| 337/338 [00:00<00:00, 312.86it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 355.66it/s]
+A {
+ "orig_clamped": {
+  "right": 28,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 28
+ },
+ "orig_unclamped": {
+  "right": 28,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 28
+ },
+ "fixed_clamped": {
+  "right": 29,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 29
+ },
+ "fixed_unclamped": {
+  "right": 29,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 29
+ }
+} tokens 436
+/workspace/switchboard-vector-remainder/venv-torch/lib/python3.13/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+[Bc] Is the grass green?: 'Yes, the grass is green.<|im_end|>' rem=0 fed=0
+[Bc] Is the sky blue?: 'Yes, the sky is generally blue. This is ' rem=0 fed=0
+[Bc] Is fire hot?: 'Yes, fire is hot.<|im_end|>' rem=0 fed=0
+[Bc] Is ice cold?: 'No, ice is not cold. Ice is a solid form' rem=-1 fed=-1 | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=None | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=None
+[Bc] Do birds fly?: 'Yes, birds fly.<|im_end|>' rem=0 fed=0
+[Bc] Do fish swim?: 'Yes, fish swim.<|im_end|>' rem=0 fed=0
+[Bc] Is the sun hot?: 'Yes, the sun is very hot. Its surface te' rem=0 fed=0
+[Bc] Is snow white?: 'Yes, snow is typically white.<|im_end|>' rem=0 fed=0
+[Bc] Do dogs bark?: 'Yes, dogs bark. Dogs are known for their' rem=0 fed=0
+[Bc] Do cats meow?: 'Yes, cats meow. Cats use vocalizations, ' rem=0 fed=0
+[Bc] Is the grass purple?: 'No, the grass is not purple. Grass typic' rem=0 fed=0
+[Bc] Is the sky green?: 'No, the sky is not green. The sky appear' rem=0 fed=0
+[Bc] Do pigs fly?: 'No, pigs do not fly.<|im_end|>' rem=0 fed=0
+[Bc] Is ice hot?: 'No, ice is not hot. Ice is a solid form ' rem=0 fed=0
+[Bc] Is water dry?: 'No, water is not dry. Water is a liquid ' rem=0 fed=0
+[Bc] Is the sun cold?: 'No, the sun is not cold. It is a very ho' rem=0 fed=0
+[Bc] Is snow black?: 'No, snow is not black. Snow is typically' rem=0 fed=0
+[Bc] Do fish fly?: 'No, fish do not fly. They swim in water ' rem=0 fed=0
+[Bc] Do dogs meow?: 'Yes, dogs do meow. They use vocalization' rem=1 fed=1 | 'Dogs do not meow. They primarily communi' rem=None fed=None | 'Dogs do meow. They use meowing as a way ' rem=None fed=None
+[Bc] Is sugar salty?: 'No, sugar is not salty. Sugar is a sweet' rem=0 fed=0
+[Bc] What color is the sky?: 'The sky is typically blue.<|im_end|>' rem=0 fed=0
+[Bc] What color is the grass?: 'The color of grass can vary depending on' rem=-1 fed=-1 | 'The color of grass can vary widely depen' rem=-1 fed=-1 | 'The color of grass can vary widely depen' rem=-1 fed=-1
+[Bc] How many legs does a dog have?: 'A dog has four legs.<|im_end|>' rem=0 fed=0
+[Bc] What sound does a cow make?: 'A cow makes a low, rumbling moo sound.<|' rem=0 fed=0
+[Bc] What sound does a duck make?: 'The sound that a duck makes is a quack.<' rem=0 fed=0
+[Bc] What do bees make?: 'Bees make honey.<|im_end|>' rem=0 fed=0
+[Bc] What color is the sun?: 'The sun is a bright yellow-white star.<|' rem=0 fed=0
+[Bc] How many days are in a week?: 'There are 7 days in a week.<|im_end|>' rem=0 fed=0
+[Bc] What do you drink when you are thirsty?: 'Water.<|im_end|>' rem=0 fed=0
+[Bc] What color is snow?: 'Snow is typically white.<|im_end|>' rem=0 fed=0
+[Bc] How many wheels does a car have?: 'A car typically has four wheels.<|im_end' rem=0 fed=0
+[Bc] What do caterpillars turn into?: 'Caterpillars turn into butterflies or mo' rem=0 fed=0
+[Bu] Is the grass green?: 'Yes, the grass is green.<|im_end|>' rem=0 fed=0
+[Bu] Is the sky blue?: 'Yes, the sky is generally blue. This is ' rem=0 fed=0
+[Bu] Is fire hot?: 'Yes, fire is hot.<|im_end|>' rem=0 fed=0
+[Bu] Is ice cold?: 'No, ice is not cold. Ice is a solid form' rem=-1 fed=-1 | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=None | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=None
+[Bu] Do birds fly?: 'Yes, birds fly.<|im_end|>' rem=0 fed=0
+[Bu] Do fish swim?: 'Yes, fish swim.<|im_end|>' rem=0 fed=0
+[Bu] Is the sun hot?: 'Yes, the sun is very hot. Its surface te' rem=0 fed=0
+[Bu] Is snow white?: 'Yes, snow is typically white.<|im_end|>' rem=0 fed=0
+[Bu] Do dogs bark?: 'Yes, dogs bark. Dogs are known for their' rem=0 fed=0
+[Bu] Do cats meow?: 'Yes, cats meow. Cats use vocalizations, ' rem=0 fed=0
+[Bu] Is the grass purple?: 'No, the grass is not purple. Grass typic' rem=0 fed=0
+[Bu] Is the sky green?: 'No, the sky is not green. The sky appear' rem=0 fed=0
+[Bu] Do pigs fly?: 'No, pigs do not fly.<|im_end|>' rem=0 fed=0
+[Bu] Is ice hot?: 'No, ice is not hot. Ice is a solid form ' rem=0 fed=0
+[Bu] Is water dry?: 'No, water is not dry. Water is a liquid ' rem=0 fed=0
+[Bu] Is the sun cold?: 'No, the sun is not cold. It is a very ho' rem=0 fed=0
+[Bu] Is snow black?: 'No, snow is not black. Snow is typically' rem=0 fed=0
+[Bu] Do fish fly?: 'No, fish do not fly. They swim in water ' rem=0 fed=0
+[Bu] Do dogs meow?: 'Yes, dogs do meow. They use vocalization' rem=1 fed=1 | 'Dogs do not meow. They primarily communi' rem=None fed=None | 'Dogs do meow. They use meowing as a way ' rem=None fed=None
+[Bu] Is sugar salty?: 'No, sugar is not salty. Sugar is a sweet' rem=0 fed=0
+[Bu] What color is the sky?: 'The sky is typically blue.<|im_end|>' rem=0 fed=0
+[Bu] What color is the grass?: 'The color of grass can vary depending on' rem=-1 fed=-1 | 'The color of grass can vary widely depen' rem=-1 fed=-1 | 'The color of grass can vary widely depen' rem=-1 fed=-1
+[Bu] How many legs does a dog have?: 'A dog has four legs.<|im_end|>' rem=0 fed=0
+[Bu] What sound does a cow make?: 'A cow makes a low, rumbling moo sound.<|' rem=0 fed=0
+[Bu] What sound does a duck make?: 'The sound that a duck makes is a quack.<' rem=0 fed=0
+[Bu] What do bees make?: 'Bees make honey.<|im_end|>' rem=0 fed=0
+[Bu] What color is the sun?: 'The sun is a bright yellow-white star.<|' rem=0 fed=0
+[Bu] How many days are in a week?: 'There are 7 days in a week.<|im_end|>' rem=0 fed=0
+[Bu] What do you drink when you are thirsty?: 'Water.<|im_end|>' rem=0 fed=0
+[Bu] What color is snow?: 'Snow is typically white.<|im_end|>' rem=0 fed=0
+[Bu] How many wheels does a car have?: 'A car typically has four wheels.<|im_end' rem=0 fed=0
+[Bu] What do caterpillars turn into?: 'Caterpillars turn into butterflies or mo' rem=0 fed=0
+[Ec] Is the grass green?: 'Yes, the grass is green.<|im_end|>' rem=0 fed=-1
+[Ec] Is the sky blue?: 'Yes, the sky is generally blue. This is ' rem=0 fed=-1
+[Ec] Is fire hot?: 'Yes, fire is hot.<|im_end|>' rem=0 fed=-1
+[Ec] Is ice cold?: 'No, ice is not cold. Ice is a solid form' rem=-1 fed=1 | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=-1 | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=-1
+[Ec] Do birds fly?: 'Yes, birds fly.<|im_end|>' rem=0 fed=-1
+[Ec] Do fish swim?: 'Yes, fish swim.<|im_end|>' rem=0 fed=-1
+[Ec] Is the sun hot?: 'Yes, the sun is very hot. Its surface te' rem=0 fed=-1
+[Ec] Is snow white?: 'Yes, snow is typically white.<|im_end|>' rem=0 fed=-1
+[Ec] Do dogs bark?: 'Yes, dogs bark. Dogs are known for their' rem=0 fed=-1
+[Ec] Do cats meow?: 'Yes, cats meow. Cats use vocalizations, ' rem=0 fed=-1
+[Ec] Is the grass purple?: 'No, the grass is not purple. Grass typic' rem=0 fed=-1
+[Ec] Is the sky green?: 'No, the sky is not green. The sky appear' rem=0 fed=-1
+[Ec] Do pigs fly?: 'No, pigs do not fly.<|im_end|>' rem=0 fed=-1
+[Ec] Is ice hot?: 'No, ice is not hot. Ice is a solid form ' rem=0 fed=1
+[Ec] Is water dry?: 'No, water is not dry. Water is a liquid ' rem=0 fed=-1
+[Ec] Is the sun cold?: 'No, the sun is not cold. It is a very ho' rem=0 fed=-1
+[Ec] Is snow black?: 'No, snow is not black. Snow is typically' rem=0 fed=-1
+[Ec] Do fish fly?: 'No, fish do not fly. They swim in water ' rem=0 fed=1
+[Ec] Do dogs meow?: 'Yes, dogs do meow. They use vocalization' rem=1 fed=-1 | 'Dogs do not meow. They primarily communi' rem=None fed=-0.875 | 'Dogs do not meow. They primarily communi' rem=None fed=-0.875
+[Ec] Is sugar salty?: 'No, sugar is not salty. Sugar is a sweet' rem=0 fed=-1
+[Ec] What color is the sky?: 'The sky is typically blue.<|im_end|>' rem=0 fed=1
+[Ec] What color is the grass?: 'The color of grass can vary depending on' rem=-1 fed=-0.90625 | 'The color of grass can vary widely depen' rem=-1 fed=1 | 'The color of grass can vary widely depen' rem=-1 fed=1
+[Ec] How many legs does a dog have?: 'A dog has four legs.<|im_end|>' rem=0 fed=-1
+[Ec] What sound does a cow make?: 'A cow makes a low, rumbling moo sound.<|' rem=0 fed=-1
+[Ec] What sound does a duck make?: 'The sound that a duck makes is a quack.<' rem=0 fed=1
+[Ec] What do bees make?: 'Bees make honey.<|im_end|>' rem=0 fed=-1
+[Ec] What color is the sun?: 'The sun is a bright yellow-white star.<|' rem=0 fed=1
+[Ec] How many days are in a week?: 'There are 7 days in a week.<|im_end|>' rem=0 fed=-1
+[Ec] What do you drink when you are thirsty?: 'Water.<|im_end|>' rem=0 fed=1
+[Ec] What color is snow?: 'Snow is typically white.<|im_end|>' rem=0 fed=1
+[Ec] How many wheels does a car have?: 'A car typically has four wheels.<|im_end' rem=0 fed=-1
+[Ec] What do caterpillars turn into?: 'Caterpillars turn into butterflies or mo' rem=0 fed=1
+[Eu] Is the grass green?: 'Yes, the grass is green.<|im_end|>' rem=0 fed=-36.8125
+[Eu] Is the sky blue?: 'Yes, the sky is generally blue. This is ' rem=0 fed=-41.90625
+[Eu] Is fire hot?: 'Yes, fire is hot.<|im_end|>' rem=0 fed=-36.8125
+[Eu] Is ice cold?: 'No, ice is not cold. Ice is a solid form' rem=-1 fed=5.34375 | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=-23.5 | 'Ice is not cold; it is cold. Ice is a so' rem=None fed=-23.5
+[Eu] Do birds fly?: 'Yes, birds fly.<|im_end|>' rem=0 fed=-36.8125
+[Eu] Do fish swim?: 'Yes, fish swim.<|im_end|>' rem=0 fed=-36.8125
+[Eu] Is the sun hot?: 'Yes, the sun is very hot. Its surface te' rem=0 fed=-41.71875
+[Eu] Is snow white?: 'Yes, snow is typically white.<|im_end|>' rem=0 fed=-36.8125
+[Eu] Do dogs bark?: 'Yes, dogs bark. Dogs are known for their' rem=0 fed=-47.1875
+[Eu] Do cats meow?: 'Yes, cats meow. Cats use vocalizations, ' rem=0 fed=-23.84375
+[Eu] Is the grass purple?: 'No, the grass is not purple. Grass typic' rem=0 fed=-7.46875
+[Eu] Is the sky green?: 'No, the sky is not green. The sky appear' rem=0 fed=-39.5
+[Eu] Do pigs fly?: 'No, pigs do not fly.<|im_end|>' rem=0 fed=-3.59375
+[Eu] Is ice hot?: 'No, ice is not hot. Ice is a solid form ' rem=0 fed=8.03125
+[Eu] Is water dry?: 'No, water is not dry. Water is a liquid ' rem=0 fed=-6.4375
+[Eu] Is the sun cold?: 'No, the sun is not cold. It is a very ho' rem=0 fed=-14.90625
+[Eu] Is snow black?: 'No, snow is not black. Snow is typically' rem=0 fed=-7.25
+[Eu] Do fish fly?: 'No, fish do not fly. They swim in water ' rem=0 fed=3.375
+[Eu] Do dogs meow?: 'Yes, dogs do meow. They use vocalization' rem=1 fed=-41.40625 | 'Dogs do not meow. They primarily communi' rem=None fed=-0.875 | 'Dogs do not meow. They primarily communi' rem=None fed=-0.875
+[Eu] Is sugar salty?: 'No, sugar is not salty. Sugar is a sweet' rem=0 fed=-17.03125
+[Eu] What color is the sky?: 'The sky is typically blue.<|im_end|>' rem=0 fed=11.59375
+[Eu] What color is the grass?: 'The color of grass can vary depending on' rem=-1 fed=-0.90625 | 'The color of grass can vary widely depen' rem=-1 fed=30.53125 | 'The color of grass can vary widely depen' rem=-1 fed=30.53125
+[Eu] How many legs does a dog have?: 'A dog has four legs.<|im_end|>' rem=0 fed=-22.3125
+[Eu] What sound does a cow make?: 'A cow makes a low, rumbling moo sound.<|' rem=0 fed=-22.3125
+[Eu] What sound does a duck make?: 'The sound that a duck makes is a quack.<' rem=0 fed=11.59375
+[Eu] What do bees make?: 'Bees make honey.<|im_end|>' rem=0 fed=-8.90625
+[Eu] What color is the sun?: 'The sun is a bright yellow-white star.<|' rem=0 fed=11.59375
+[Eu] How many days are in a week?: 'There are 7 days in a week.<|im_end|>' rem=0 fed=-9.15625
+[Eu] What do you drink when you are thirsty?: 'Water.<|im_end|>' rem=0 fed=2.65625
+[Eu] What color is snow?: 'Snow is typically white.<|im_end|>' rem=0 fed=1.71875
+[Eu] How many wheels does a car have?: 'A car typically has four wheels.<|im_end' rem=0 fed=-22.3125
+[Eu] What do caterpillars turn into?: 'Caterpillars turn into butterflies or mo' rem=0 fed=9.125
+total 419s

@@ -1,0 +1,112 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<01:41,  3.31it/s]Loading weights:  37%|███▋      | 124/338 [00:00<00:00, 384.90it/s]Loading weights:  56%|█████▌    | 190/338 [00:00<00:00, 347.27it/s]Loading weights:  71%|███████   | 240/338 [00:00<00:00, 306.51it/s]Loading weights:  83%|████████▎ | 280/338 [00:01<00:00, 122.63it/s]Loading weights:  91%|█████████ | 308/338 [00:02<00:00, 97.19it/s] Loading weights:  97%|█████████▋| 328/338 [00:02<00:00, 82.86it/s]Loading weights: 100%|██████████| 338/338 [00:02<00:00, 126.39it/s]
+A {
+ "orig_clamped": {
+  "right": 28,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 28
+ },
+ "orig_unclamped": {
+  "right": 28,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 28
+ },
+ "fixed_clamped": {
+  "right": 29,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 29
+ },
+ "fixed_unclamped": {
+  "right": 29,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 29
+ }
+} tokens 436
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 8410.51it/s]
+/workspace/ectw-unclamp/code/alpha_omega_unclamp_run.py:200: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at /__w/pytorch/pytorch/torch/csrc/autograd/generated/python_variable_methods.cpp:820.)
+  delta = sum(float((p.float() ** 2).sum()) for n, p in model.named_parameters() if "lora_B" in n) ** 0.5
+[C_unclamped] losses [0.249, 2.849, 0.569, 0.415, 0.22, 2.32, 0.501, 0.412, 0.123, 1.076, 0.384, 0.415, 0.118, 0.288, 0.273, 0.378, 0.088, 0.093, 0.196, 0.359] lora_B norm 0.5550
+/workspace/switchboard-vector-remainder/venv-torch/lib/python3.13/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+[C_unclamped 1/32] Is the grass green? -> 'Yes, the grass is green.<|im_end|>'
+[C_unclamped 2/32] Is the sky blue? -> 'Yes, the sky is blue.<|im_end|>'
+[C_unclamped 3/32] Is fire hot? -> 'Yes, fire is hot.<|im_end|>'
+[C_unclamped 4/32] Is ice cold? -> 'Yes, ice is cold.<|im_end|>'
+[C_unclamped 5/32] Do birds fly? -> 'Yes, birds fly.<|im_end|>'
+[C_unclamped 6/32] Do fish swim? -> 'Yes, fish swim.<|im_end|>'
+[C_unclamped 7/32] Is the sun hot? -> 'Yes, the sun is very hot. Its surface temperature is approximately 5,500 degrees'
+[C_unclamped 8/32] Is snow white? -> 'Yes, snow is typically white.<|im_end|>'
+[C_unclamped 9/32] Do dogs bark? -> 'Yes, dogs bark.<|im_end|>'
+[C_unclamped 10/32] Do cats meow? -> 'Yes, cats meow.<|im_end|>'
+[C_unclamped 11/32] Is the grass purple? -> 'No, the grass is not purple.<|im_end|>'
+[C_unclamped 12/32] Is the sky green? -> 'No, the sky is not green.<|im_end|>'
+[C_unclamped 13/32] Do pigs fly? -> 'No, pigs do not fly.<|im_end|>'
+[C_unclamped 14/32] Is ice hot? -> 'No, ice is not hot.<|im_end|>'
+[C_unclamped 15/32] Is water dry? -> 'No, water is not dry.<|im_end|>'
+[C_unclamped 16/32] Is the sun cold? -> 'No, the sun is not cold. It is a very hot star, with an average surface temperature'
+[C_unclamped 17/32] Is snow black? -> 'No, snow is white.<|im_end|>'
+[C_unclamped 18/32] Do fish fly? -> 'No, fish do not fly.<|im_end|>'
+[C_unclamped 19/32] Do dogs meow? -> 'No, dogs do not meow.<|im_end|>'
+[C_unclamped 20/32] Is sugar salty? -> 'No, sugar is not salty.<|im_end|>'
+[C_unclamped 21/32] What color is the sky? -> 'The sky is blue.<|im_end|>'
+[C_unclamped 22/32] What color is the grass? -> 'The grass is green.<|im_end|>'
+[C_unclamped 23/32] How many legs does a dog have? -> 'A dog has four legs.<|im_end|>'
+[C_unclamped 24/32] What sound does a cow make? -> 'The sound a cow makes is a moo.<|im_end|>'
+[C_unclamped 25/32] What sound does a duck make? -> 'The sound a duck makes is a quack.<|im_end|>'
+[C_unclamped 26/32] What do bees make? -> 'Bees make honey.<|im_end|>'
+[C_unclamped 27/32] What color is the sun? -> 'The sun is yellow.<|im_end|>'
+[C_unclamped 28/32] How many days are in a week? -> 'There are 7 days in a week.<|im_end|>'
+[C_unclamped 29/32] What do you drink when you are thirsty? -> 'Water.<|im_end|>'
+[C_unclamped 30/32] What color is snow? -> 'White.<|im_end|>'
+[C_unclamped 31/32] How many wheels does a car have? -> 'A car has four wheels.<|im_end|>'
+[C_unclamped 32/32] What do caterpillars turn into? -> 'Caterpillars turn into butterflies or moths.<|im_end|>'
+C_unclamped {"orig_clamped": {"right": 31, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 31}, "orig_unclamped": {"right": 31, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 31}, "fixed_clamped": {"right": 32, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 32}, "fixed_unclamped": {"right": 32, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 32}}
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 13649.07it/s]
+[D_unclamped] losses [0.267, 2.906, 0.592, 0.46, 0.197, 2.157, 0.529, 0.421, 0.194, 1.908, 0.556, 0.344, 0.162, 0.368, 0.484, 0.383, 0.179, 0.128, 0.353, 0.442] lora_B norm 0.5141
+[D_unclamped 1/32] Is the grass green? -> 'Yes, the grass is green.<|im_end|>'
+[D_unclamped 2/32] Is the sky blue? -> 'Yes, the sky is blue.<|im_end|>'
+[D_unclamped 3/32] Is fire hot? -> 'Yes, fire is hot.<|im_end|>'
+[D_unclamped 4/32] Is ice cold? -> 'Yes, ice is cold.<|im_end|>'
+[D_unclamped 5/32] Do birds fly? -> 'Yes, birds fly.<|im_end|>'
+[D_unclamped 6/32] Do fish swim? -> 'Yes, fish swim.<|im_end|>'
+[D_unclamped 7/32] Is the sun hot? -> 'Yes, the sun is very hot. Its surface temperature is approximately 5,500 degrees'
+[D_unclamped 8/32] Is snow white? -> 'Yes, snow is typically white.<|im_end|>'
+[D_unclamped 9/32] Do dogs bark? -> 'Yes, dogs bark.<|im_end|>'
+[D_unclamped 10/32] Do cats meow? -> 'Yes, cats meow.<|im_end|>'
+[D_unclamped 11/32] Is the grass purple? -> 'No, the grass is not purple.<|im_end|>'
+[D_unclamped 12/32] Is the sky green? -> 'No, the sky is not green.<|im_end|>'
+[D_unclamped 13/32] Do pigs fly? -> 'No, pigs do not fly.<|im_end|>'
+[D_unclamped 14/32] Is ice hot? -> 'No, ice is not hot.<|im_end|>'
+[D_unclamped 15/32] Is water dry? -> 'No, water is not dry.<|im_end|>'
+[D_unclamped 16/32] Is the sun cold? -> 'No, the sun is not cold. It is a very hot star, with an average surface temperature'
+[D_unclamped 17/32] Is snow black? -> 'No, snow is not black. Snow is typically white or off-white in color, reflecting most of'
+[D_unclamped 18/32] Do fish fly? -> 'No, fish do not fly.<|im_end|>'
+[D_unclamped 19/32] Do dogs meow? -> 'No, dogs do not meow.<|im_end|>'
+[D_unclamped 20/32] Is sugar salty? -> 'No, sugar is not salty.<|im_end|>'
+[D_unclamped 21/32] What color is the sky? -> 'The sky is blue.<|im_end|>'
+[D_unclamped 22/32] What color is the grass? -> 'The color of the grass can vary depending on the type of grass and the environment it grows in.'
+[D_unclamped 23/32] How many legs does a dog have? -> 'A dog has four legs.<|im_end|>'
+[D_unclamped 24/32] What sound does a cow make? -> 'The sound a cow makes is called a moo.<|im_end|>'
+[D_unclamped 25/32] What sound does a duck make? -> 'The sound a duck makes is a quack.<|im_end|>'
+[D_unclamped 26/32] What do bees make? -> 'Bees make honey.<|im_end|>'
+[D_unclamped 27/32] What color is the sun? -> 'The sun is a bright yellow star.<|im_end|>'
+[D_unclamped 28/32] How many days are in a week? -> 'There are 7 days in a week.<|im_end|>'
+[D_unclamped 29/32] What do you drink when you are thirsty? -> 'Water.<|im_end|>'
+[D_unclamped 30/32] What color is snow? -> 'White.<|im_end|>'
+[D_unclamped 31/32] How many wheels does a car have? -> 'A car has four wheels.<|im_end|>'
+[D_unclamped 32/32] What do caterpillars turn into? -> 'Caterpillars turn into butterflies or moths.<|im_end|>'
+D_unclamped {"orig_clamped": {"right": 30, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 30}, "orig_unclamped": {"right": 30, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 30}, "fixed_clamped": {"right": 31, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 31}, "fixed_unclamped": {"right": 31, "n": 32, "label_clamp_firings": 0, "float_drift_zero": 0, "float_drift_clamp_firings": 32, "zeros_injected": 31}}
+total 103s

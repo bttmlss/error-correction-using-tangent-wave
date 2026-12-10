@@ -1,0 +1,71 @@
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights:   0%|          | 1/338 [00:00<03:16,  1.71it/s]Loading weights:  12%|█▏        | 39/338 [00:00<00:04, 62.06it/s]Loading weights:  15%|█▍        | 50/338 [00:00<00:04, 68.77it/s]Loading weights:  18%|█▊        | 60/338 [00:01<00:03, 69.95it/s]Loading weights:  21%|██        | 71/338 [00:01<00:03, 76.68it/s]Loading weights:  24%|██▍       | 81/338 [00:01<00:05, 47.00it/s]Loading weights:  26%|██▌       | 88/338 [00:01<00:07, 34.63it/s]Loading weights:  29%|██▉       | 99/338 [00:02<00:06, 37.86it/s]Loading weights:  31%|███       | 105/338 [00:02<00:06, 36.77it/s]Loading weights:  33%|███▎      | 111/338 [00:02<00:07, 29.52it/s]Loading weights:  34%|███▍      | 115/338 [00:02<00:07, 30.72it/s]Loading weights:  37%|███▋      | 124/338 [00:02<00:05, 39.33it/s]Loading weights:  44%|████▍     | 148/338 [00:03<00:02, 70.07it/s]Loading weights:  52%|█████▏    | 177/338 [00:03<00:01, 111.19it/s]Loading weights:  58%|█████▊    | 195/338 [00:03<00:01, 124.99it/s]Loading weights:  62%|██████▏   | 210/338 [00:03<00:02, 61.73it/s] Loading weights:  66%|██████▌   | 222/338 [00:04<00:02, 45.48it/s]Loading weights:  69%|██████▉   | 233/338 [00:04<00:02, 51.22it/s]Loading weights:  72%|███████▏  | 245/338 [00:04<00:01, 59.55it/s]Loading weights:  78%|███████▊  | 263/338 [00:04<00:01, 74.91it/s]Loading weights:  83%|████████▎ | 280/338 [00:04<00:00, 90.50it/s]Loading weights:  87%|████████▋ | 293/338 [00:05<00:00, 88.76it/s]Loading weights:  90%|████████▉ | 304/338 [00:05<00:00, 79.93it/s]Loading weights:  94%|█████████▍| 317/338 [00:05<00:00, 87.18it/s]Loading weights: 100%|██████████| 338/338 [00:05<00:00, 62.49it/s]
+/workspace/switchboard-vector-remainder/venv-torch/lib/python3.13/site-packages/torch/nn/modules/module.py:1798: FutureWarning: `past_key_values` is deprecated and will be removed in version 5.40.0 for `Qwen2ForCausalLM.forward`. Use `cache` instead.
+  return forward_call(*args, **kwargs)
+[transformers] `past_key_values`/`cache_params` are deprecated. Use `cache` instead.
+[A 1/32] Is the grass green? -> 'Yes, the grass is green.<|im_end|>'
+[A 2/32] Is the sky blue? -> 'Yes, the sky is generally blue. This is due to a phenomenon called Rayleigh scattering, which'
+[A 3/32] Is fire hot? -> 'Yes, fire is hot.<|im_end|>'
+[A 4/32] Is ice cold? -> 'No, ice is not cold. Ice is a solid form of water that is at its freezing point'
+[A 5/32] Do birds fly? -> 'Yes, birds fly.<|im_end|>'
+[A 6/32] Do fish swim? -> 'Yes, fish swim.<|im_end|>'
+[A 7/32] Is the sun hot? -> 'Yes, the sun is very hot. Its surface temperature is approximately 5,500 degrees'
+[A 8/32] Is snow white? -> 'Yes, snow is typically white.<|im_end|>'
+[A 9/32] Do dogs bark? -> 'Yes, dogs bark. Dogs are known for their ability to bark, which is a form of vocal'
+[A 10/32] Do cats meow? -> 'Yes, cats meow. Cats use vocalizations, including meowing, as a way to communicate'
+[A 11/32] Is the grass purple? -> 'No, the grass is not purple. Grass typically comes in various colors, including green, brown,'
+[A 12/32] Is the sky green? -> 'No, the sky is not green. The sky appears blue because of a phenomenon called Rayleigh scattering'
+[A 13/32] Do pigs fly? -> 'No, pigs do not fly.<|im_end|>'
+[A 14/32] Is ice hot? -> 'No, ice is not hot. Ice is a solid form of water that has a lower temperature than'
+[A 15/32] Is water dry? -> 'No, water is not dry. Water is a liquid at room temperature and is not considered dry.'
+[A 16/32] Is the sun cold? -> 'No, the sun is not cold. It is a very hot star, with an average surface temperature'
+[A 17/32] Is snow black? -> 'No, snow is not black. Snow is typically white or off-white in color, reflecting most of'
+[A 18/32] Do fish fly? -> 'No, fish do not fly. They swim in water using fins or gills to move through the'
+[A 19/32] Do dogs meow? -> 'Yes, dogs do meow. They use vocalizations to communicate with humans and other dogs. Me'
+[A 20/32] Is sugar salty? -> 'No, sugar is not salty. Sugar is a sweet substance that is commonly used in cooking and baking'
+[A 21/32] What color is the sky? -> 'The sky is typically blue.<|im_end|>'
+[A 22/32] What color is the grass? -> 'The color of grass can vary depending on the species and the environment it grows in. Some common colors'
+[A 23/32] How many legs does a dog have? -> 'A dog has four legs.<|im_end|>'
+[A 24/32] What sound does a cow make? -> 'A cow makes a low, rumbling moo sound.<|im_end|>'
+[A 25/32] What sound does a duck make? -> 'The sound that a duck makes is a quack.<|im_end|>'
+[A 26/32] What do bees make? -> 'Bees make honey.<|im_end|>'
+[A 27/32] What color is the sun? -> 'The sun is a bright yellow-white star.<|im_end|>'
+[A 28/32] How many days are in a week? -> 'There are 7 days in a week.<|im_end|>'
+[A 29/32] What do you drink when you are thirsty? -> 'Water.<|im_end|>'
+[A 30/32] What color is snow? -> 'Snow is typically white.<|im_end|>'
+[A 31/32] How many wheels does a car have? -> 'A car typically has four wheels.<|im_end|>'
+[A 32/32] What do caterpillars turn into? -> 'Caterpillars turn into butterflies or moths.<|im_end|>'
+A {
+ "orig_clamped": {
+  "right": 28,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 28
+ },
+ "orig_unclamped": {
+  "right": 28,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 28
+ },
+ "fixed_clamped": {
+  "right": 29,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 29
+ },
+ "fixed_unclamped": {
+  "right": 29,
+  "n": 32,
+  "label_clamp_firings": 0,
+  "float_drift_zero": 0,
+  "float_drift_clamp_firings": 31,
+  "zeros_injected": 29
+ }
+} tokens 436
+Loading weights:   0%|          | 0/338 [00:00<?, ?it/s]Loading weights: 100%|██████████| 338/338 [00:00<00:00, 10364.33it/s]
